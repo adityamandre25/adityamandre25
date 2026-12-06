@@ -30,10 +30,6 @@
   <img src="https://skillicons.dev/icons?i=cpp" width="46" height="46" alt="C++" />
 </a>
 &nbsp;
-<a href="https://www.docker.com" target="_blank" rel="noreferrer">
-  <img src="https://skillicons.dev/icons?i=docker" width="46" height="46" alt="Docker" />
-</a>
-&nbsp;
 <a href="https://git-scm.com" target="_blank" rel="noreferrer">
   <img src="https://skillicons.dev/icons?i=git" width="46" height="46" alt="Git" />
 </a>
